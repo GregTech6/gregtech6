@@ -1,5 +1,5 @@
 /**
- * Copyright (c) 2023 GregTech-6 Team
+ * Copyright (c) 2026 GregTech-6 Team
  *
  * This file is part of GregTech.
  *
@@ -153,6 +153,13 @@ public class BlockBaseRail extends BlockRailBase implements IBlockBase, IBlockSe
 			}
 		}
 		return ToolCompat.onToolClick(this, aTool, aRemainingDurability, aQuality, aPlayer, aChatReturn, aPlayerInventory, aSneaking, aStack, aWorld, aSide, aX, aY, aZ, aHitX, aHitY, aHitZ);
+	}
+	
+	public void onNeighborBlockChange(World aWorld, int aX, int aY, int aZ, Block aBlock)  {
+		if (!aWorld.isRemote) {
+			byte tMeta = WD.meta(aWorld, aX, aY, aZ);
+			func_150048_a(aWorld, aX, aY, aZ, tMeta, field_150053_a ? tMeta & 7 : tMeta, aBlock);
+		}
 	}
 	
 	protected boolean func_150058_a(World aWorld, int aX, int aY, int aZ, int p_150058_5_, boolean p_150058_6_, int p_150058_7_) {
