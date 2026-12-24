@@ -1,5 +1,5 @@
 /**
- * Copyright (c) 2025 GregTech-6 Team
+ * Copyright (c) 2026 GregTech-6 Team
  *
  * This file is part of GregTech.
  *
@@ -80,6 +80,131 @@ public class Compat_Recipes_HarvestCraft extends CompatMods {
 				}
 			}
 		}
+		
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "artichokeseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "asparagusseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "bambooshootseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "barleyseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "beanseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "beetseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "bellpepperseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "blackberryseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "blueberryseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "broccoliseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "brusselsproutseedItem"   , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cabbageseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cactusfruitseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "candleberryseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cantaloupeseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cauliflowerseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "celeryseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "chilipepperseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "coffeeseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cornseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cottonseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cranberryseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cucumberseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "curryleafseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "eggplantseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "garlicseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "gingerseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "grapeseedItem"           , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "kiwiseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "leekseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "lettuceseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "mustardseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "oatsseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "okraseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "onionseedItem"           , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "parsnipseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "peanutseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "peasseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "pineappleseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "radishseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "raspberryseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "rhubarbseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "riceseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "rutabagaseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "ryeseedItem"             , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "scallionseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "seaweedseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "sesameseedsseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "soybeanseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "spiceleafseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "spinachseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "strawberryseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "sweetpotatoseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "teaseedItem"             , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "tomatoseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "turnipseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "waterchestnutseedItem"   , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "whitemushroomseedItem"   , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "wintersquashseedItem"    , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Squeezer .addRecipe1(T, 16, 16, ST.make(MD.HaC, "zucchiniseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "artichokeseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "asparagusseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "bambooshootseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "barleyseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "beanseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "beetseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "bellpepperseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "blackberryseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "blueberryseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "broccoliseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "brusselsproutseedItem"   , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cabbageseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cactusfruitseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "candleberryseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cantaloupeseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cauliflowerseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "celeryseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "chilipepperseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "coffeeseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cornseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cottonseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cranberryseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "cucumberseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "curryleafseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "eggplantseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "garlicseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "gingerseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "grapeseedItem"           , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "kiwiseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "leekseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "lettuceseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "mustardseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "oatsseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "okraseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "onionseedItem"           , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "parsnipseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "peanutseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "peasseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "pineappleseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "radishseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "raspberryseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "rhubarbseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "riceseedItem"            , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "rutabagaseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "ryeseedItem"             , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "scallionseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "seaweedseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "sesameseedsseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "soybeanseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "spiceleafseedItem"       , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "spinachseedItem"         , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "strawberryseedItem"      , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "sweetpotatoseedItem"     , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "teaseedItem"             , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "tomatoseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "turnipseedItem"          , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "waterchestnutseedItem"   , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "whitemushroomseedItem"   , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "wintersquashseedItem"    , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		RM.Juicer   .addRecipe1(T, 16, 16, ST.make(MD.HaC, "zucchiniseedItem"        , 1, 0), NF, FL.Oil_Seed.make(10), ZL_IS);
+		
+		
+		
 		
 		FoodsGT.put(ST.make(MD.HaC, "fruitsaladItem" , 1), 0, 0, 0, 20, 0);
 		FoodsGT.put(ST.make(MD.HaC, "citrussaladItem", 1), 0, 0, 0, 10, 0);
