@@ -1,20 +1,25 @@
 This is the most recent Changelog. It also contains some of the changes inside the >>>UPCOMING<<< Versions (most of the time). This is for 1.7.10 btw.
 
 
+6.17.09: (Not released yet)
+Nothing (I tend to only add finished Stuff to the Changelog).
+
+
 6.17.08: (Not released yet)
 Nothing (I tend to only add finished Stuff to the Changelog).
 
 
-6.17.07: (Not released yet, trying to get it done before holiday weekend)
+6.17.07:
 [FIXED] Some World Loading Issue that HodgePodge introduced with FastUtils. If you use Libraries like this to replace stuff, make sure they actually work the same on the outside...
 [FIXED] Supporter Certificates were causing Lag because a File just grew in size over time. Lets hope people dont get spammed with duplicate Certificates after this fix.
 [FIXED] Some Tooltip Crash with TiC Tweaks, i think. They really shouldnt have made the iterator BEFORE posting the Tooltip Event and then use that likely to be invalid Iterator afterwards...
 [FIXED] Recipes related to AE Seed Crystals, which should fucking WORK now...
+[FIXED] Harvestcraft Seeds now all give at least 10L Seed Oil.
 [CHANGED] GT Rails will no longer check if they are supported, whenever a Block Update happens, making it possible to have floating Rails if you use Pistons. This new feature also fixes a particular Rail dupe glitch for my Rails.
 [CHANGED] Crucibles are now 100 times harder to break when not empty.
 [CHANGED] Rubber-Tree-Resin-Holes will now always spawn, if there is no other loaded Rubber-Tree-Resin-Holes within 256 Blocks.
 [CHANGED] Slightly more than doubled Bio Diesel Fuel Value and added Mixer Recipe to obtain it.
-[CHANGED] Small portable Fluid containers like capsule-Cell-Containers, Measuring Pots, Jugs, Thermos Cans and Barometer Gas Cylinders, can now store Powerconducting Fluids.
+[CHANGED] Small portable Fluid containers like Capsule-Cell-Containers, Measuring Pots, Jugs, Thermos Cans and Barometer Gas Cylinders (Not Drums, Barrels or Tanks), can now store Powerconducting Fluids.
 [ADDED] Vindicator Flower to indicate Rare Earth deposits. Please note that previously those were indicated by Orechids, so there isnt much to them aside from the pun.
 [ADDED] Kilo-Gibbl-O-Meter for more heavy duty Gibbl related sensoring.
 [ADDED] Tungsten Thermos Can, just because.
